@@ -1,9 +1,10 @@
-name: Node.js DevSecOps Pipeline
+name: GitOps DevSecOps Pipeline
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - devsecops
 
 jobs:
-  devsecops:
+  run-on-commit:
     runs-on: ubuntu-latest
