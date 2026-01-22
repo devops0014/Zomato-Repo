@@ -1,10 +1,21 @@
-name: GitOps DevSecOps Pipeline
+name: Node.js DevSecOps Pipeline
 
 on:
   push:
-    branches:
-      - devsecops
+    branches: [ "main" ]
 
 jobs:
-  run-on-commit:
+  devsecops:
     runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Install dependencies
+        run: npm install
