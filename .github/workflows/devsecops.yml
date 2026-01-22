@@ -2,7 +2,7 @@ name: Node.js DevSecOps Pipeline
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "devsecops" ]
 
 jobs:
   devsecops:
